@@ -27,3 +27,17 @@ def lambda_handler(event, context):
             "body": json.dumps(data)
         }
         return response
+
+    elif http_method == "PUT":
+        body = json.loads(event["body"])
+
+        for item in data["items"]:
+            if item["id"] == body["id"]:
+                item.update(body)
+                break
+
+        response = {
+            "statusCode": 200,
+            "body": json.dumps(data)
+        }
+        return response
