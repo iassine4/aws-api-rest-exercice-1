@@ -41,3 +41,24 @@ def lambda_handler(event, context):
             "body": json.dumps(data)
         }
         return response
+
+    elif http_method == "DELETE":
+        body = json.loads(event["body"])
+
+        for index, item in enumerate(data["items"]):
+            if item["id"] == body["id"]:
+                del data["items"][index]
+                break
+
+        response = {
+            "statusCode": 200,
+            "body": json.dumps(data)
+        }
+        return response
+
+    else:
+        response = {
+            "statusCode": 405,
+            "body": json.dumps({"error": "Method not allowed"})
+        }
+        return response
