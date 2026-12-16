@@ -17,3 +17,13 @@ def lambda_handler(event, context):
             "body": json.dumps(data)
         }
         return response
+
+    elif http_method == "POST":
+        body = json.loads(event["body"])
+        data["items"].append(body)
+
+        response = {
+            "statusCode": 200,
+            "body": json.dumps(data)
+        }
+        return response
