@@ -1,5 +1,8 @@
 # AWS REST API — Exercice 1
 
+Voici l'URL du point de terminaison (endpoint) de l'API REST
+
+- https://xwtvfab049.execute-api.eu-west-3.amazonaws.com/test/items
 ## Présentation
 
 Ce projet est réalisé dans le cadre de la formation Python AWS.
