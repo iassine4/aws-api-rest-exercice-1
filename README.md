@@ -11,13 +11,13 @@ L'objectif est de créer une API REST en Python en utilisant Amazon API Gateway 
 - Python 3.12
 - AWS Lambda
 - Amazon API Gateway
-- Postman
+- Bruno
 - PyCharm
 - Git et GitHub
 
 ## Architecture
 
-Postman → Amazon API Gateway → AWS Lambda
+Bruno → Amazon API Gateway → AWS Lambda
 
 ## Méthodes HTTP
 
@@ -34,4 +34,32 @@ Postman → Amazon API Gateway → AWS Lambda
 
 ## État du projet
 
-En cours de développement.
+## Déploiement AWS
+
+- Région : Europe (Paris) — eu-west-3
+- Fonction Lambda : aws-rest-api-exercice-1
+- API REST : aws-rest-api-exercice-1
+- Intégration : proxy Lambda
+- Étape de déploiement : test
+- Ressource : /items
+
+## Tests avec Bruno
+
+| Méthode | Ressource | Action | Résultat |
+|---|---|---|---|
+| GET | /items | Consulter les articles | 200 OK |
+| POST | /items | Ajouter un article | 200 OK |
+| PUT | /items | Modifier un article | 200 OK |
+| DELETE | /items | Supprimer un article | 200 OK |
+
+## Limites
+
+Les données sont stockées en mémoire dans la fonction Lambda.
+Leur persistance entre les exécutions n'est pas garantie.
+
+Cette API est destinée à un exercice pédagogique et utilise
+uniquement des données fictives.
+
+## État du projet
+
+Développement, déploiement AWS et tests Bruno terminés.
